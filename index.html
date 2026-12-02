@@ -58,9 +58,13 @@ h2{font-size:clamp(30px,3.2vw,44px);line-height:1.25;letter-spacing:-.025em;font
 .node h3{font-size:clamp(19px,1.6vw,22px);font-weight:600;margin:4px 0 8px}
 .node.last h3{color:var(--acc)}
 .node p{font-size:16px;color:var(--body);line-height:1.6}
-.path.p3{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:72px}
+.lab-acc{color:var(--acc);font-weight:500;font-size:15px;letter-spacing:.02em;margin-bottom:12px}
+.h-big{font-size:clamp(44px,4.6vw,66px);line-height:1.15;letter-spacing:-.035em}
+h2+.lead{margin-top:18px;font-size:clamp(18px,1.6vw,22px);color:var(--body)}
+.path.p3{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:64px}
 .p3 .node{padding-top:34px}
-.p3 .node h3{font-size:clamp(22px,2vw,28px);font-weight:600;line-height:1.35;margin:0 0 10px;color:var(--ink)}
+.p3 .node .when{font-size:15px;color:var(--mute)}
+.p3 .node h3{font-size:clamp(22px,2vw,28px);font-weight:600;line-height:1.35;margin:4px 0 10px;color:var(--ink)}
 .p3 .node.last h3{color:var(--acc)}
 .p3 .node p{font-size:clamp(17px,1.4vw,19px);color:var(--body)}
 .coda{margin-top:72px;font-family:"Noto Serif KR",serif;font-size:clamp(24px,2.4vw,34px);line-height:1.45}
@@ -219,12 +223,13 @@ body.dark .fill{background:var(--nink)}
 
 <section class="slide" aria-label="주제의 변화">
  <div class="wrap">
-  <p class="lab rv">01 주제의 변화</p>
-  <h2 class="rv" style="--d:1">주제가 바뀔 때마다,<br>나에게 한 걸음씩 가까워졌습니다.</h2>
+  <p class="lab lab-acc rv">고민의 과정 1</p>
+  <h2 class="h-big rv" style="--d:1">주제의 변화</h2>
+  <p class="lead rv" style="--d:2">주제가 바뀔 때마다, 나에게 한 걸음씩 가까워졌습니다.</p>
   <div class="path p3">
-   <div class="node"><h3>키워드와 관심사 탐색</h3><p>세심함과 브랜드</p></div>
-   <div class="node"><h3>업무 환경 기반의 주제 탐색</h3><p>뷰티·의료 분야의 AI 사전 상담</p></div>
-   <div class="node last"><h3>피드백 기반의 주제 탐색</h3><p>멀티모달 간 불일치와 신뢰도</p></div>
+   <div class="node"><p class="when">9~10월</p><h3>키워드 기반의 주제 탐색</h3><p>세심함과 브랜드</p></div>
+   <div class="node"><p class="when">10~11월</p><h3>업무 환경 기반의 주제 탐색</h3><p>뷰티·의료 분야의 AI 사전 상담</p></div>
+   <div class="node last"><p class="when">11~12월</p><h3>피드백 기반의 주제 탐색</h3><p>초개인화 시대의 세심한 소통</p></div>
   </div>
  </div>
 </section>
