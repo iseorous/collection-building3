@@ -77,6 +77,17 @@ h2+.lead{margin-top:18px;font-size:clamp(18px,1.6vw,22px);color:var(--body)}
 .qa h3 b{color:var(--acc);font-weight:600}
 .qa p{font-size:17px;color:var(--body);line-height:1.65}
 
+/* 나에 대한 탐구 — 질문 > 답(핵심어 굵게), 다음 키로 한 단계씩 */
+.qx{margin-top:clamp(28px,5vh,48px);max-width:52em}
+.ask{font-size:clamp(20px,1.9vw,26px);font-weight:600;line-height:1.45;color:var(--ink)}
+.ask::before{content:"Q.";margin-right:10px;color:var(--acc)}
+.ans{margin-top:10px;font-size:clamp(18px,1.6vw,22px);line-height:1.7;color:var(--body)}
+.ans b{font-weight:600;color:var(--ink)}
+.ans .sp{display:block;height:.5em}
+.ans+.ask{margin-top:clamp(28px,5vh,48px)}
+.st{opacity:0;transform:translateY(10px);transition:opacity .6s ease,transform .7s var(--ease)}
+.st.shown{opacity:1;transform:none}
+
 /* 4 키워드 */
 .kw{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:44px}
 .kw .tag{font-size:14px;color:var(--mute)}
@@ -234,15 +245,29 @@ body.dark .fill{background:var(--nink)}
  </div>
 </section>
 
-<section class="slide" aria-label="나를 찾기 위한 질문들">
+<section class="slide" aria-label="나에 대한 탐구 1">
  <div class="wrap">
-  <p class="lab rv">02 나를 찾기 위한 질문들</p>
-  <ol class="qa">
-   <li class="rv" style="--d:1"><h3><b>Q1</b><span>나는 왜 남들보다<br>거슬리는 것이 많을까?</span></h3><p>조금 더 예민해서<br>세세한 것들이 보인다.</p></li>
-   <li class="rv" style="--d:3"><h3><b>Q2</b><span>그래서 나는<br>어떤 노력을 했지?</span></h3><p>익숙해지고 무뎌지려고 노력했다.<br>거슬리는 것을 대하는 감정은 가라앉았지만,<br>내 눈에 거슬리는 것 자체를 없앨 수는 없었다.</p></li>
-   <li class="rv" style="--d:5"><h3><b>Q3</b><span>그래서 나는<br>무엇을 하기로 했지?</span></h3><p>상대방을 더 많이 관찰하고 헤아리려고 했다.<br>조금 더 열린 마음으로 상대를 받아들이게 되었고,<br>행간, 표정, 말투, 분위기 등에 담긴<br>함축적 의미를 잘 이해하게 되었다.</p></li>
-   <li class="rv" style="--d:7"><h3><b>Q4</b><span>그 과정에서 나는 무엇이 재미있고<br>무엇이 힘들었지?</span></h3><p>함축적 의미를 이해하는 것이 재미있고,<br>내가 느끼는 거슬림을 상대에게 주지 않기 위한 노력이<br>엄청난 에너지를 쓰는 일이라고 느꼈다.</p></li>
-  </ol>
+  <p class="lab lab-acc rv">고민의 과정 2</p>
+  <h2 class="h-big rv" style="--d:1">나에 대한 탐구</h2>
+  <div class="qx">
+   <p class="ask rv" style="--d:3">나는 왜 남들보다 거슬리는 것이 많을까?</p>
+   <p class="ans st" data-s="1">조금 더 <b>예민해서</b> 세세한 것들이 보인다.</p>
+   <p class="ask st" data-s="2">그래서 나는 어떤 노력을 했지?</p>
+   <p class="ans st" data-s="3">익숙해지고 무뎌지려고 노력했다.<span class="sp"></span>거슬리는 것을 대하는 감정은 가라앉았지만,<br>내 눈에 거슬리는 것 자체를 <b>없앨 수는 없었다</b>.</p>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="나에 대한 탐구 2">
+ <div class="wrap">
+  <p class="lab lab-acc rv">고민의 과정 2</p>
+  <h2 class="h-big rv" style="--d:1">나에 대한 탐구</h2>
+  <div class="qx">
+   <p class="ask rv" style="--d:3">그래서 나는 무엇을 하기로 했지?</p>
+   <p class="ans st" data-s="1">상대방을 더 많이 <b>관찰하고 헤아리려고</b> 했다.<span class="sp"></span>조금 더 열린 마음으로 상대를 받아들이게 되었고,<br>행간, 표정, 말투, 분위기 등에 담긴 함축적 의미를 잘 이해하게 되었다.</p>
+   <p class="ask st" data-s="2">그 과정에서 나는 무엇이 재미있고 무엇이 힘들었지?</p>
+   <p class="ans st" data-s="3"><b>함축적 의미를 이해하는 것</b>이 재미있고,<br>내가 느끼는 거슬림을 상대에게 주지 않기 위한 노력이<br><b>엄청난 에너지를 쓰는 일</b>이라고 느꼈다.</p>
+  </div>
  </div>
 </section>
 
@@ -382,6 +407,7 @@ const NOTES=[
  '오늘은 그동안 주제가 어떻게 바뀌어 왔는지, 그 과정에서 저를 어떻게 다시 보게 되었는지, 그리고 그 끝에 정한 연구 주제를 말씀드리려 합니다.',
  '주제는 세 번 바뀌었지만, 바뀔 때마다 제가 무엇에 끌리고 왜 끌리는지에 조금씩 가까워졌습니다.',
  '교수님께서 키워드를 선천적인 것에서 찾아보라고 하셔서, 제가 타고난 것과 살아오며 해 온 것을 질문으로 나눠 봤습니다.',
+ '',
  '처음에는 \'섬세함\'을 키워드로 생각했는데, 사전적 의미를 다시 보니 결과물의 결에 가까운 말이었습니다. 제 모습은 타고난 예민함을, 상대를 위한 세심함으로 바꿔 온 쪽에 더 가깝습니다.',
  '제가 소통하는 방식을 한 문장으로 줄이면 이렇습니다. 그리고 이 문장의 \'어긋남\'이 제 연구의 출발점이 됩니다.',
  '지난 소논문에서는 인지심리학의 틀로 현상을 찾았지만, 그 틀로는 설명되지 않는 부분이 남았습니다. 그걸 설명할 언어를 찾다가 기호학에 왔고, 이번 연구는 모달리티가 맞을 때가 아니라 어긋날 때를 봅니다.',
@@ -453,29 +479,35 @@ function cycle(on){
 /* 장 넘기기 */
 const S=$$('.slide'),N=S.length;let cur=-1;
 const pad=n=>String(n).padStart(2,'0'),notes=$('#notes'),nbtn=$('#nbtn');
-function go(n,push=true){
+let step=0;
+const maxStep=sl=>Math.max(0,...[...sl.querySelectorAll('.st')].map(e=>+e.dataset.s));
+function applySteps(){S[cur].querySelectorAll('.st').forEach(e=>e.classList.toggle('shown',+e.dataset.s<=step))}
+function fwd(){if(cur>=0&&step<maxStep(S[cur])){step++;applySteps()}else go(cur+1)}
+function back(){if(step>0){step--;applySteps()}else go(cur-1,true,true)}
+function go(n,push=true,toEnd=false){
  n=Math.max(0,Math.min(N-1,n));if(n===cur)return;cur=n;
+ step=toEnd||RM?maxStep(S[n]):0;applySteps();
  S.forEach((s,i)=>{const on=i===n;s.classList.toggle('on',on);s.inert=!on;if(on)s.scrollTop=0});
  const dark=S[n].dataset.theme==='dark';document.body.classList.toggle('dark',dark);dkT=dark?1:0;
  $('#fill').style.width=((n+1)/N*100)+'%';
  $('#cnt').textContent=pad(n+1)+' / '+pad(N);
  notes.textContent=NOTES[n]||'';
  if(push)history.replaceState(null,'','#'+(n+1));
- cycle(n===9);
+ cycle(n===10);
 }
-$('#next').onclick=()=>go(cur+1);$('#prev').onclick=()=>go(cur-1);
+$('#next').onclick=fwd;$('#prev').onclick=back;
 nbtn.onclick=()=>{const s=notes.classList.toggle('show');nbtn.setAttribute('aria-pressed',s)};
 addEventListener('keydown',e=>{
  const k=e.key;
- if(['ArrowRight','ArrowDown','PageDown',' '].includes(k)){e.preventDefault();go(cur+1)}
- else if(['ArrowLeft','ArrowUp','PageUp'].includes(k)){e.preventDefault();go(cur-1)}
+ if(['ArrowRight','ArrowDown','PageDown',' '].includes(k)){e.preventDefault();fwd()}
+ else if(['ArrowLeft','ArrowUp','PageUp'].includes(k)){e.preventDefault();back()}
  else if(k==='Home')go(0);else if(k==='End')go(N-1);
  else if(k==='n'||k==='N'||k==='ㅜ')nbtn.click();
  else if(k==='f'||k==='F'||k==='ㄹ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.()}
 });
 let x0=null,y0=null;
 addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
-addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.4)go(cur+(dx<0?1:-1));x0=null},{passive:true});
+addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.4)(dx<0?fwd:back)();x0=null},{passive:true});
 addEventListener('hashchange',()=>{const h=parseInt(location.hash.slice(1));if(h)go(h-1,false)});
 go((parseInt(location.hash.slice(1))||1)-1,false);
 })();
