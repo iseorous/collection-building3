@@ -99,6 +99,19 @@ h2+.lead{margin-top:18px;font-size:clamp(18px,1.6vw,22px);color:var(--body)}
 .kw .arr{align-self:center;font-family:"Noto Serif KR",serif;font-size:18px;color:var(--mute);text-align:center;padding-top:20px}
 .kw .arr i{display:block;font-style:normal;font-size:28px;color:var(--ink);margin-top:4px}
 
+/* 키워드 탐구 — 라벨 > 영문 키워드(우리말) > 역할 > 정의 > 세 줄 표 */
+.kwx{max-width:900px}
+.h-big .ko{font-size:.42em;font-weight:500;color:var(--mute);letter-spacing:-.01em;margin-left:16px}
+.kwx .role{margin-top:10px;font-size:16px;color:var(--acc);font-weight:500}
+.kwx .def{margin-top:18px;font-family:"Noto Serif KR",serif;font-size:clamp(22px,2.2vw,30px);line-height:1.5}
+.kwx .flow{margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:17px}
+.kwx .flow b{font-weight:600}
+.kwx .flow i{font-style:normal;color:var(--mute)}
+.mine{margin-top:32px;border-top:1px solid var(--line)}
+.mine li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:13px 0;border-bottom:1px solid var(--line);font-size:17px}
+.mine b{font-weight:400;font-size:14px;color:var(--mute);padding-top:3px}
+.kwx .kn{margin-top:16px;font-size:15px;color:var(--mute)}
+
 /* 5 한 문장 — 어긋남은 어긋난 채로, 맞춰는 하나로 */
 .one .big{font-family:"Noto Serif KR",serif;font-weight:500;font-size:clamp(36px,5vw,76px);line-height:1.4;letter-spacing:-.03em}
 .ghost{position:relative;display:inline-block;isolation:isolate}
@@ -203,6 +216,8 @@ body.dark .fill{background:var(--nink)}
  .on .path::before{transform:scaleY(1)}
  .node{padding:0 0 18px 30px}
  .qa li,.two,.cg,.hs,.vs,.kw{grid-template-columns:minmax(0,1fr)}
+ .mine li{grid-template-columns:minmax(0,1fr);gap:2px}
+ .h-big .ko{display:block;margin:6px 0 0}
  .qa li{gap:4px}
  .kw .arr{padding:0;text-align:left}
  .kw .arr i{display:inline;margin-left:8px}
@@ -271,14 +286,37 @@ body.dark .fill{background:var(--nink)}
  </div>
 </section>
 
-<section class="slide" aria-label="키워드 정의">
- <div class="wrap">
-  <p class="lab rv">03 키워드 정의</p>
-  <div class="kw">
-   <div class="k1 rv" style="--d:1"><p class="tag">타고난 것</p><h3>예민함</h3><p>미세한 차이에 빠르게 반응하는 감각.</p><p>남들이 지나치는 어긋남이 보이고,<br>그래서 거슬림도 많다.</p></div>
-   <p class="arr rv" style="--d:4">승화<i>→</i></p>
-   <div class="k2 rv" style="--d:6"><p class="tag">만들어 온 것</p><h3>세심함</h3><p>상대가 말하지 않은 필요와 불편을<br>미리 알아차리고, 헤아리고,<br>그에 맞게 움직이는 노력.</p><p>더 하는 것뿐 아니라,<br>덜 하거나 하지 않는 것도 포함한다.</p></div>
-  </div>
+<section class="slide" aria-label="키워드 예민함">
+ <div class="wrap kwx">
+  <p class="lab lab-acc rv">고민의 과정 3 · 키워드 탐구 1</p>
+  <h2 class="h-big rv" style="--d:1">Sensitivity<span class="ko">예민함</span></h2>
+  <p class="role rv" style="--d:2">감각의 해상도</p>
+  <p class="def rv" style="--d:3">미세한 차이를 감지하고, 구별하는 감각</p>
+  <ul class="mine rv" style="--d:5"><li><b>향하는 곳</b><span>차이 그 자체</span></li><li><b>묻는 것</b><span>“이것과 저것은 왜 다르다고 느껴지지?”</span></li><li><b>나의 이야기</b><span>예민해서 세세한 것이 보인다</span></li></ul>
+   <p class="kn rv" style="--d:6">남들이 지나치는 어긋남이 보이고, 그래서 거슬림도 많다.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="키워드 읽어 내기">
+ <div class="wrap kwx">
+  <p class="lab lab-acc rv">고민의 과정 3 · 키워드 탐구 2</p>
+  <h2 class="h-big rv" style="--d:1">Decode<span class="ko">읽어 내기</span></h2>
+  <p class="role rv" style="--d:2">의미의 해석</p>
+  <p class="def rv" style="--d:3">말과 목소리, 표정에 실린 신호를 서로 맞춰 보며,<br>말하지 않은 의미를 읽어 내는 일</p>
+  <ul class="mine rv" style="--d:5"><li><b>향하는 곳</b><span>말 너머의 의미</span></li><li><b>묻는 것</b><span>“말은 이렇게 하는데, 진짜 뜻은 뭘까?”</span></li><li><b>나의 이야기</b><span>행간, 표정, 말투, 분위기에 담긴 함축적 의미를 이해하는 것이 재미있다</span></li></ul>
+   <p class="kn rv" style="--d:6">스튜어트 홀의 인코딩/디코딩: 보내는 쪽이 의미를 담고(encode), 받는 쪽이 읽어 낸다(decode). 받는 쪽은 보낸 의도와 다르게 읽을 수도 있다.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="키워드 세심함">
+ <div class="wrap kwx">
+  <p class="lab lab-acc rv">고민의 과정 3 · 키워드 탐구 3</p>
+  <h2 class="h-big rv" style="--d:1">Attentiveness<span class="ko">세심함</span></h2>
+  <p class="role rv" style="--d:2">마음의 태도</p>
+  <p class="def rv" style="--d:3">상대방의 의도를 미리 알아차리고, 헤아리고,<br>그에 맞는 행동으로 완성된다.</p>
+   <p class="flow rv" style="--d:4"><b>알아차림</b><i>→</i><b>헤아림</b><i>→</i><b>움직임</b></p>
+  <ul class="mine rv" style="--d:5"><li><b>향하는 곳</b><span>상대</span></li><li><b>묻는 것</b><span>“어떻게 대하는 것이 가장 바람직할까?”</span></li><li><b>나의 이야기</b><span>내가 느끼는 거슬림을 상대에게 주고 싶지 않다</span></li></ul>
+   <p class="kn rv" style="--d:6">덜 하거나, 하지 않는 것도 세심함에 포함된다.</p>
  </div>
 </section>
 
@@ -409,6 +447,8 @@ const NOTES=[
  '교수님께서 키워드를 선천적인 것에서 찾아보라고 하셔서, 제가 타고난 것과 살아오며 해 온 것을 질문으로 나눠 봤습니다.',
  '',
  '처음에는 \'섬세함\'을 키워드로 생각했는데, 사전적 의미를 다시 보니 결과물의 결에 가까운 말이었습니다. 제 모습은 타고난 예민함을, 상대를 위한 세심함으로 바꿔 온 쪽에 더 가깝습니다.',
+ 'Decode는 스튜어트 홀의 인코딩/디코딩에서 가져온 말입니다. 예민함으로 차이를 알아차리면, 그 차이에서 말하지 않은 의미를 읽어 내는 것이 제가 즐거워하는 일이었습니다.',
+ '세심함은 그렇게 읽어 낸 것을 상대에게 맞춰 전하는 태도입니다. 예민함이 보는 것, Decode가 읽는 것이라면, 세심함은 전하는 것입니다.',
  '제가 소통하는 방식을 한 문장으로 줄이면 이렇습니다. 그리고 이 문장의 \'어긋남\'이 제 연구의 출발점이 됩니다.',
  '지난 소논문에서는 인지심리학의 틀로 현상을 찾았지만, 그 틀로는 설명되지 않는 부분이 남았습니다. 그걸 설명할 언어를 찾다가 기호학에 왔고, 이번 연구는 모달리티가 맞을 때가 아니라 어긋날 때를 봅니다.',
  '흔히 인용되는 93%라는 숫자는 맥락이 빠진 채 퍼졌지만, 원래 연구는 바로 신호가 어긋날 때를 다뤘습니다. 저는 그 질문을 AI 앞으로 가져가 보려 합니다.',
@@ -493,7 +533,7 @@ function go(n,push=true,toEnd=false){
  $('#cnt').textContent=pad(n+1)+' / '+pad(N);
  notes.textContent=NOTES[n]||'';
  if(push)history.replaceState(null,'','#'+(n+1));
- cycle(n===10);
+ cycle(n===12);
 }
 $('#next').onclick=fwd;$('#prev').onclick=back;
 nbtn.onclick=()=>{const s=notes.classList.toggle('show');nbtn.setAttribute('aria-pressed',s)};
